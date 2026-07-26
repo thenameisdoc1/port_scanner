@@ -9,6 +9,7 @@ for port in ports:
     result = sock.connect_ex((target_host, port))
 
     if result == 0:
+
         print(f"Port {port} is open")
     else:
         print(f"Port {port} is closed")
